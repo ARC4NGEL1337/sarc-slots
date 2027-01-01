@@ -1,1 +1,28 @@
-{"id":"sarc-slots","title":"SARC · Inventario por slots","version":"0.2.2","compatibility":{"minimum":"14","verified":"14.371"},"relationships":{"systems":[{"id":"nimble","type":"system"}]},"esmodules":["slots.js"]}
+{
+  "id": "sarc-slots",
+  "title": "SARC · Inventario por slots",
+  "version": "0.2.3",
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14.371"
+  },
+  "relationships": {
+    "systems": [
+      {
+        "id": "nimble",
+        "type": "system"
+      }
+    ]
+  },
+  "esmodules": [
+    "slots.js"
+  ],
+  "url": "https://github.com/ARC4NGEL1337/sarc-slots",
+  "manifest": "https://github.com/ARC4NGEL1337/sarc-slots/releases/latest/download/module.json",
+  "download": "https://github.com/ARC4NGEL1337/sarc-slots/releases/download/v0.2.3/sarc-slots.zip",
+  "authors": [
+    {
+      "name": "SARC"
+    }
+  ]
+}
